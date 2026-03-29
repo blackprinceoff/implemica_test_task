@@ -1,1 +1,0 @@
-# implemica_test_task
